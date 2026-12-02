@@ -17,7 +17,7 @@ create index sessions_user_id_idx on public.sessions (user_id);
 
 -- Create a profile whenever a user signs up
 create function public.handle_new_user()
-returns trigger
+returns trigger 
 language plpgsql
 security definer set search_path = ''
 as $$
