@@ -40,4 +40,4 @@ jobs:
           EXPO_PUBLIC_SUPABASE_URL: ${{ secrets.EXPO_PUBLIC_SUPABASE_URL }}
           EXPO_PUBLIC_SUPABASE_KEY: ${{ secrets.EXPO_PUBLIC_SUPABASE_KEY }}
         with:
-          command: eas update --branch pr-${{ github.event.number }} --message "PR #${{ github.event.number }} @ ${{github.event.pull_request.head.sha }}"
+          command: eas update --branch pr-${{ github.event.number }} --message "PR ${{ github.event.number }} @ ${{github.event.pull_request.head.sha }}"
